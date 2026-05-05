@@ -1,0 +1,13 @@
+.vs/
+bin/
+obj/
+packages/
+TestResults/
+*.user
+*.rsuser
+*.suo
+*.cache
+*.pdb
+github.bat
+[Bb]in/
+[Oo]bj/
